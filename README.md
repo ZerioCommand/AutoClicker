@@ -16,7 +16,8 @@
 
 </div>
 
-<!-- Paste main preview screenshot/GIF here (Ctrl+V) -->
+<img width="1920" height="1029" alt="{9BB9B7AD-72C7-4B58-AC83-23D1405D2C13}" src="https://github.com/user-attachments/assets/bd31884d-3c39-441c-9de4-7e59649f3ad4" />
+
 
 ---
 
@@ -54,14 +55,8 @@ AutoClicker includes two full layouts so you can keep it tiny next to your work 
 | **Compact** | Narrow auto-fitting window (`420 px` base width) with collapsible animated settings tabs. |
 | **Standard** | Wide resizable window (`760×480` default) with a sidebar navigation menu and maximize/restore support. |
 
-### Compact Mode
-<!-- Paste Compact Mode screenshot here (Ctrl+V) -->
-
 ### Standard Mode
-<!-- Paste Standard Mode screenshot here (Ctrl+V) -->
-
-### Tray Menu, Quick Profile Picker & Mini-Widget
-<!-- Paste Tray / Mini-Widget screenshot here (Ctrl+V) -->
+<img width="1920" height="1028" alt="{EB9E0594-27B3-4EF4-88A7-FB06399752FC}" src="https://github.com/user-attachments/assets/16e5e043-01af-4a3f-8df2-933000edf51b" />
 
 ---
 
@@ -128,7 +123,8 @@ AutoClicker includes two full layouts so you can keep it tiny next to your work 
 - Displays an **offline-generated QR code** directly inside the app — scan it with your phone camera (or click the URL to copy it).
 - Control **Start / Stop** and switch **Profiles** directly from your mobile browser.
 
-<!-- Paste Web Companion screenshot here (Ctrl+V) -->
+<img width="1916" height="929" alt="{70329F7F-C674-4A68-93E1-69399B9E0702}" src="https://github.com/user-attachments/assets/ab139f8d-2c08-467b-8ca3-1f7d6c0d54d1" />
+
 
 #### Clean Registry
 - Deletes the entire `HKCU\Software\NeonClicker` key (all settings, profiles, and macros) and exits cleanly.
@@ -156,7 +152,8 @@ Alongside the built-in **Default** dark cyan theme, the release includes **3 rea
 | **Cyberpunk** | Deep midnight (`#080811`) with cyber yellow (`#F3E600`), neon cyan (`#00F0FF`) & crimson (`#FF003C`) | Tiled SVG vector tech grid, cyan crosshairs, yellow diagonals & red markers (`DrawingBrush`) |
 | **Neon Pink / Synthwave** | Deep twilight indigo (`#0D0D1A`) with hot neon pink (`#FF2A6D`) & electric cyan (`#05D9E8`) | Clean solid dark-neon surface (`SolidColorBrush`) |
 
-<!-- Paste Themes showcase screenshot here (Ctrl+V) -->
+<img width="872" height="648" alt="image" src="https://github.com/user-attachments/assets/68a8a97f-0176-4d11-8c65-7941b709e20a" />
+
 
 <details>
 <summary><b>🛠️ How to create your own .xaml theme (Template)</b></summary>
@@ -237,13 +234,13 @@ Open **Settings → Advanced → Clean Registry** to remove all settings, profil
 
 ## 📋 Changelog
 
-<!-- Add version history here -->
+
 
 ---
 
 ## 🗺️ Roadmap
 
-<!-- Add planned features here -->
+
 
 ---
 
@@ -251,12 +248,6 @@ Open **Settings → Advanced → Clean Registry** to remove all settings, profil
 
 - **GitHub (More Projects):** [ZerioCommand](https://github.com/ZerioCommand?tab=repositories)
 - **Support Development:** [YooMoney](https://yoomoney.ru/fundraise/1HDE991OFG2.260427)
-<!--
-- **Website:** [Title](https://example.com)
-- **Telegram:** [@username](https://t.me/username)
-- **Discord:** [Server Invite](https://discord.gg/invite)
-- **Email:** [email@example.com](mailto:email@example.com)
--->
 
 ---
 
